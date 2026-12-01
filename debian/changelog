@@ -1,3 +1,21 @@
+stom-pi-ui (0.1.1) unstable; urgency=medium
+
+  * mod-ui submodule bumped 30e3256c -> 2d5f556b (fork branch stom-pi-ui, rebased
+    onto upstream 52d04a4b / PRs #230-#232). The HMI command set the companion
+    app speaks was restored on top: cps (set a control port by instance and
+    symbol) and fps (load a file into an atom:Path parameter), both of which only
+    ever existed on the retired pi-ede branch, plus fpc pushes so HMI file pickers
+    show the loaded state.
+    TcpHMI now reconnects when the companion app's stream closes; previously
+    only reads logged the error and the HMI stayed dead until mod-ui restarted.
+  * /etc/default/stom-pi now pins MOD_HMI_TCP_PORT=9898, the port stom-pi-hmi
+    binds. mod-ui's own default (5000) never matched it, so the webserver retried
+    the connection forever and no HMI message was ever exchanged.
+  * /etc/default/stom-pi sets MOD_HMI_TIMEOUT=10 so an unanswered HMI message
+    cannot wedge the one-in-flight queue for good (0, the default, waits forever).
+
+ -- Dataforte <info@dataforte.net>  Tue, 01 Dec 2026 12:00:00 +0200
+
 stom-pi-ui (0.1.0) unstable; urgency=medium
 
   * Initial packaging of the Stom-Pi web UI / HMI server (mod-ui). Ships HTML

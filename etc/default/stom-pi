@@ -31,6 +31,13 @@
 # app is not running). For a physical serial HMI instead set:  MOD_HMI_TRANSPORT=serial
 MOD_HMI_TRANSPORT=tcp
 
-# Where the companion app listens; only needed when it runs on another machine.
+# Where the companion app listens. The port must match the port stom-pi-hmi
+# binds (9898, see lib/hmi_server.dart); mod-ui's own default is 5000 and does
+# not match, which leaves the webserver retrying forever.
 #MOD_HMI_TCP_HOST=127.0.0.1
-#MOD_HMI_TCP_PORT=5000
+MOD_HMI_TCP_PORT=9898
+
+# Give up on an unanswered HMI message after N seconds (0 = wait forever). The
+# HMI transport is one message in flight at a time, so without this a companion
+# app that stops replying (e.g. restarted mid-queue) wedges the queue for good.
+MOD_HMI_TIMEOUT=10
