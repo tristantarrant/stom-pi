@@ -1,0 +1,135 @@
+{
+    "/hmi/group1": [],
+    "/hmi/knob1": [
+        {
+            "minimum": -96.0,
+            "instance": "/graph/Comp",
+            "momentary": 0,
+            "steps": 107,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "THRESHOLD",
+            "group": null,
+            "dividers": null,
+            "label": "COMP THRES",
+            "maximum": 10.0,
+            "tempo": false
+        },
+        {
+            "minimum": 1.0,
+            "instance": "/graph/Comp",
+            "momentary": 0,
+            "steps": 20,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "RATIO",
+            "group": null,
+            "dividers": null,
+            "label": "COMP RATIO",
+            "maximum": 20.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob2": [
+        {
+            "minimum": 0.0,
+            "instance": "/graph/AmpVTS",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "gain",
+            "group": null,
+            "dividers": null,
+            "label": "AMP GAIN",
+            "maximum": 1.0,
+            "tempo": false
+        },
+        {
+            "minimum": 0.0,
+            "instance": "/graph/AmpVTS",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "treble",
+            "group": null,
+            "dividers": null,
+            "label": "AMP TONE",
+            "maximum": 1.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob3": [
+        {
+            "minimum": -24.0,
+            "instance": "/graph/CabIV",
+            "momentary": 0,
+            "steps": 49,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "gain",
+            "group": null,
+            "dividers": null,
+            "label": "CAB GAIN",
+            "maximum": 24.0,
+            "tempo": false
+        },
+        {
+            "minimum": 0.0,
+            "instance": "/graph/Verb_Plate",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "blend",
+            "group": null,
+            "dividers": null,
+            "label": "REVERB MIX",
+            "maximum": 1.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob4": [
+        {
+            "minimum": 0.0,
+            "instance": "/graph/Phaser",
+            "momentary": 0,
+            "steps": 101,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "dry_wet",
+            "group": null,
+            "dividers": null,
+            "label": "PHASER MIX",
+            "maximum": 100.0,
+            "tempo": false
+        },
+        {
+            "minimum": -70.0,
+            "instance": "/graph/Gate",
+            "momentary": 0,
+            "steps": 83,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "threshold",
+            "group": null,
+            "dividers": null,
+            "label": "GATE THRES",
+            "maximum": 12.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/footswitch1": [],
+    "/hmi/footswitch2": [],
+    "/hmi/footswitch3": [],
+    "/bpm": []
+}

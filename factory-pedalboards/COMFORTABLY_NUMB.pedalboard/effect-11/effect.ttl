@@ -1,0 +1,15 @@
+@prefix atom: <http://lv2plug.in/ns/ext/atom#> .
+@prefix lv2: <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix state: <http://lv2plug.in/ns/ext/state#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+	a pset:Preset ;
+	lv2:appliesTo <http://open-music-kontrollers.ch/lv2/notes#notes> ;
+	state:state [
+		<http://open-music-kontrollers.ch/lv2/notes#text> """===COMFORTABLY NUMB (1979)===\nChain: Kars > EQ(fil4) > Comp(Dynacomp) > Boost(ST-2) > Big Muff(Ram's Head) > AmpVTS(Hiwatt DR103) > CabIV(WEM 4x12) > [DryWet + MDA Leslie(Yamaha RA-200)] > Digital Delay(MXR, 370ms) > Out\n\nSnapshots: 1 INTRO_CLEAN (Muff off, low gain)  2 SOLO_FULL  3 OUTRO_WIDE (wider Leslie + delay)\n\nStarting values from documented sessions (gilmourish.com, Ultimate Guitar, Reverb News):\nMuff TONE 35% VOLUME 55% (sources disagree on sustain; this build has no sustain knob - tune TONE/VOLUME by ear)\nAmpVTS gain 25% (Hiwatt at ~3/10) B 5 M 5 T 6 P 5\nDelay 370ms (dotted 8th @120bpm) feedback 40-50% mix 35%\nLeslie mixed LOW (output 30%) - should be felt, not heard\n\nTUNE ON TARGET: A/B against the recording (isolated solo). Check bloom/sustain vs note definition (Muff), fizz above 3-4kHz (AmpVTS treble/bright, EQ LP), feedback resistance (AmpVTS gain <= 0.3). Use modmeter + modspectre.\n\nNOTE: delay time derives from BPM+NOTES (NOTES 6 = dotted 8th); verify in the built plugin.""" ;
+		<http://open-music-kontrollers.ch/lv2/notes#fontHeight> "14"^^xsd:int
+	] .

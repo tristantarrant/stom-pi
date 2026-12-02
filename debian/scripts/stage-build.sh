@@ -4,6 +4,7 @@
 #   usr/lib/stom-pi/libmod_utils.so        C extension (JACK/LILV bridge used via ctypes by modtools.utils)
 #   usr/share/stom-pi/html                 all of mod-ui/html
 #   usr/share/stom-pi/factory-pedalboards  factory pedalboard content
+#   usr/share/stom-pi/irs                 speaker cabinet IRs for the cabsim-IR-loader (GPLv2+, see irs/ATTRIBUTION.txt)
 #   usr/bin/stom-pi                       launcher script (sources: FHS-mirror dirs at repo root)
 #   etc/default/stom-pi                   operator overrides for the launcher (conffile)
 #   usr/lib/systemd/system/stom-pi.service systemd unit; dh_installsystemd handles enable/disable
@@ -58,6 +59,12 @@ mkdir -p "$STAGE/usr/share/stom-pi/html"
 cp -a "$SRC/mod-ui/html/." "$STAGE/usr/share/stom-pi/html/"
 mkdir -p "$STAGE/usr/share/stom-pi/factory-pedalboards"
 cp -a "$SRC/factory-pedalboards/." "$STAGE/usr/share/stom-pi/factory-pedalboards/"
+
+# Speaker cabinet IRs (pre-trimmed for the cabsim-IR-loader's 2048-sample
+# window; GPLv2+, see irs/ATTRIBUTION.txt)
+echo ">> staging speaker cabinet IRs"
+mkdir -p "$STAGE/usr/share/stom-pi/irs"
+cp -a "$SRC/irs/." "$STAGE/usr/share/stom-pi/irs/"
 
 # Build identifier shown on the settings page (feature in our mod-ui fork);
 # falls back to "unknown" when building from a non-git checkout.

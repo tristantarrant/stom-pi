@@ -1,0 +1,28 @@
+@prefix atom: <http://lv2plug.in/ns/ext/atom#> .
+@prefix lv2: <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix state: <http://lv2plug.in/ns/ext/state#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<>
+	a pset:Preset ;
+	lv2:appliesTo <http://open-music-kontrollers.ch/lv2/notes#notes> ;
+	state:state [
+		<http://open-music-kontrollers.ch/lv2/notes#text> """===ANOTHER BRICK IN THE WALL PART 2 (1979)===
+Chain: Kars > EQ(fil4) > Comp(desk comp) > Muff > Gate(abGate) > Phaser(Phase90/Mistress stand-in) > Boost(Cornish ST-2) > AmpVTS(Mesa/Boogie) > CabIV(US cab) > PlateX2 > Out
+
+Snapshots: 1 VERSE_DI (Strat bridge, clean DI into the desk - amp path bypassed)  2 FILL_MUFF_PHASE (doc'd fill-ins: Muff + Phase 90 rate 10%)  3 SOLO_GOLDTOP (LP neck, heavily gated/compressed, Mesa/Boogie)  4 LIVE_SWIRL (live: Dynacomp + ST-2 mild OD + Mistress)
+
+Documented (gilmourish.com, The Wall settings and setups):
+rhythm (bridge pickup): clean signal into mixing desk (double track)
+melody/fill-ins (bridge pickup): Muff and Phase 90 (rate 10%)
+solo (neck pickup): clean signal heavily gated/compressed into the desk, then Mesa/Boogie and back into the desk
+live: Dynacomp + Electric Mistress (rhythms); Dynacomp + mild OD + Mistress (solo); Mesa/Boogie + Cornish ST-2 on stage; MXR delay 440ms on ABITW 1
+
+TUNE ON TARGET: A/B against isolated stems. Verse must stay dry and articulate (no drive!). Solo: listen for the gate chug (raise Gate threshold toward -40 if needed). Muff has no sustain port in this build - tune TONE/VOLUME by ear. Phaser is a stand-in, not a Mistress - expect manual tuning.
+
+CAVEAT: the Wall's guitar sound is largely a recording/mixing artefact (per gilmourish) - these are best-effort starting values, not a replication.""" ;
+		<http://open-music-kontrollers.ch/lv2/notes#fontHeight> "14"^^xsd:int
+	] .

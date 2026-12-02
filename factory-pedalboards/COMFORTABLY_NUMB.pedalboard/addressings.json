@@ -1,0 +1,135 @@
+{
+    "/hmi/group1": [],
+    "/hmi/knob1": [
+        {
+            "minimum": 0.0,
+            "instance": "/graph/Muff",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "TONE",
+            "group": null,
+            "dividers": null,
+            "label": "MUFF TONE",
+            "maximum": 1.0,
+            "tempo": false
+        },
+        {
+            "minimum": 0.0,
+            "instance": "/graph/Muff",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "VOLUME",
+            "group": null,
+            "dividers": null,
+            "label": "MUFF VOL",
+            "maximum": 1.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob2": [
+        {
+            "minimum": 0.0,
+            "instance": "/graph/AmpVTS",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "gain",
+            "group": null,
+            "dividers": null,
+            "label": "AMP GAIN",
+            "maximum": 1.0,
+            "tempo": false
+        },
+        {
+            "minimum": 0.0,
+            "instance": "/graph/AmpVTS",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "treble",
+            "group": null,
+            "dividers": null,
+            "label": "AMP TREBLE",
+            "maximum": 1.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob3": [
+        {
+            "minimum": 0.0,
+            "instance": "/graph/DryWet",
+            "momentary": 0,
+            "steps": 201,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "xfade",
+            "group": null,
+            "dividers": null,
+            "label": "LESLEY MIX",
+            "maximum": 1.0,
+            "tempo": false
+        },
+        {
+            "minimum": 0.0,
+            "instance": "/graph/Delay",
+            "momentary": 0,
+            "steps": 101,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "LEVEL",
+            "group": null,
+            "dividers": null,
+            "label": "DELAY MIX",
+            "maximum": 100.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/knob4": [
+        {
+            "minimum": 1.0,
+            "instance": "/graph/Delay",
+            "momentary": 0,
+            "steps": 100,
+            "coloured": false,
+            "subpage": 0,
+            "page": 0,
+            "port": "FEEDBACK",
+            "group": null,
+            "dividers": null,
+            "label": "DELAY FB",
+            "maximum": 100.0,
+            "tempo": false
+        },
+        {
+            "minimum": -96.0,
+            "instance": "/graph/Comp",
+            "momentary": 0,
+            "steps": 107,
+            "coloured": false,
+            "subpage": 1,
+            "page": 0,
+            "port": "THRESHOLD",
+            "group": null,
+            "dividers": null,
+            "label": "COMP THRES",
+            "maximum": 10.0,
+            "tempo": false
+        }
+    ],
+    "/hmi/footswitch1": [],
+    "/hmi/footswitch2": [],
+    "/hmi/footswitch3": [],
+    "/bpm": []
+}

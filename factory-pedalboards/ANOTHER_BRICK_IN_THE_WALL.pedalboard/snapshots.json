@@ -1,0 +1,617 @@
+{
+    "snapshots": [
+        {
+            "name": "VERSE_DI",
+            "data": {
+                "Kars": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "volume": 80.0,
+                        "release": 4.0,
+                        "sustain": 0.0
+                    }
+                },
+                "EQ_fil4": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "enable": 1.0,
+                        "gain": 0.0,
+                        "HighPass": 1.0,
+                        "HPfreq": 80.0,
+                        "HPQ": 0.7,
+                        "LowPass": 1.0,
+                        "LPfreq": 8000.0,
+                        "LPQ": 1.0,
+                        "LSsec": 1.0,
+                        "LSfreq": 80.0,
+                        "LSq": 1.0,
+                        "LSgain": 0.0,
+                        "sec1": 1.0,
+                        "freq1": 160.0,
+                        "q1": 0.6,
+                        "gain1": 0.0,
+                        "sec2": 1.0,
+                        "freq2": 397.0,
+                        "q2": 0.6,
+                        "gain2": 0.0,
+                        "sec3": 1.0,
+                        "freq3": 1250.0,
+                        "q3": 0.6,
+                        "gain3": 0.0,
+                        "sec4": 1.0,
+                        "freq4": 2500.0,
+                        "q4": 0.6,
+                        "gain4": 0.0,
+                        "HSsec": 1.0,
+                        "HSfreq": 8000.0,
+                        "HSq": 1.0,
+                        "HSgain": 0.0,
+                        "peakreset": 1.0
+                    }
+                },
+                "Comp": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "RATIO": 3.0,
+                        "KNEE": 5.0,
+                        "THRESHOLD": -20.0,
+                        "RELEASE": 0.5,
+                        "ATTACK": 0.002,
+                        "BYPASS": 0
+                    }
+                },
+                "Muff": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "TONE": 0.35,
+                        "VOLUME": 0.55
+                    }
+                },
+                "Gate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "switch": 0,
+                        "threshold": -70.0,
+                        "attack": 30.0,
+                        "hold": 500.0,
+                        "decay": 1000.0,
+                        "gaterange": -90.0
+                    }
+                },
+                "Phaser": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "dry_wet": 30.0,
+                        "level": 0.0,
+                        "speed": 0.3
+                    }
+                },
+                "Boost": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "fslider0_": 1.2,
+                        "fslider1_": 1.0
+                    }
+                },
+                "AmpVTS": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "over": 1.0,
+                        "gain": 0.5,
+                        "bright": 0.7,
+                        "power": 0.75,
+                        "tonestack": 0.0,
+                        "bass": 0.4,
+                        "mid": 0.6,
+                        "treble": 0.5,
+                        "attack": 0.5,
+                        "squash": 0.7,
+                        "low_cut": 0.5
+                    }
+                },
+                "CabIV": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "model": 12.0,
+                        "gain": 8.0
+                    }
+                },
+                "Verb_Plate": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "bandwidth": 0.5,
+                        "tail": 0.4,
+                        "damping": 0.75,
+                        "blend": 0.25
+                    }
+                },
+                "notes": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {}
+                }
+            }
+        },
+        {
+            "name": "FILL_MUFF_PHASE",
+            "data": {
+                "Kars": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "volume": 80.0,
+                        "release": 4.0,
+                        "sustain": 0.0
+                    }
+                },
+                "EQ_fil4": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "enable": 1.0,
+                        "gain": 0.0,
+                        "HighPass": 1.0,
+                        "HPfreq": 80.0,
+                        "HPQ": 0.7,
+                        "LowPass": 1.0,
+                        "LPfreq": 8000.0,
+                        "LPQ": 1.0,
+                        "LSsec": 1.0,
+                        "LSfreq": 80.0,
+                        "LSq": 1.0,
+                        "LSgain": 0.0,
+                        "sec1": 1.0,
+                        "freq1": 160.0,
+                        "q1": 0.6,
+                        "gain1": 0.0,
+                        "sec2": 1.0,
+                        "freq2": 397.0,
+                        "q2": 0.6,
+                        "gain2": 0.0,
+                        "sec3": 1.0,
+                        "freq3": 1250.0,
+                        "q3": 0.6,
+                        "gain3": 0.0,
+                        "sec4": 1.0,
+                        "freq4": 2500.0,
+                        "q4": 0.6,
+                        "gain4": 0.0,
+                        "HSsec": 1.0,
+                        "HSfreq": 8000.0,
+                        "HSq": 1.0,
+                        "HSgain": 0.0,
+                        "peakreset": 1.0
+                    }
+                },
+                "Comp": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "RATIO": 3.0,
+                        "KNEE": 5.0,
+                        "THRESHOLD": -20.0,
+                        "RELEASE": 0.5,
+                        "ATTACK": 0.002,
+                        "BYPASS": 0
+                    }
+                },
+                "Muff": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "TONE": 0.35,
+                        "VOLUME": 0.55
+                    }
+                },
+                "Gate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "switch": 0,
+                        "threshold": -70.0,
+                        "attack": 30.0,
+                        "hold": 500.0,
+                        "decay": 1000.0,
+                        "gaterange": -90.0
+                    }
+                },
+                "Phaser": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "dry_wet": 30.0,
+                        "level": 0.0,
+                        "speed": 0.2
+                    }
+                },
+                "Boost": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "fslider0_": 1.2,
+                        "fslider1_": 1.0
+                    }
+                },
+                "AmpVTS": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "over": 1.0,
+                        "gain": 0.5,
+                        "bright": 0.7,
+                        "power": 0.75,
+                        "tonestack": 0.0,
+                        "bass": 0.4,
+                        "mid": 0.6,
+                        "treble": 0.5,
+                        "attack": 0.5,
+                        "squash": 0.7,
+                        "low_cut": 0.5
+                    }
+                },
+                "CabIV": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "model": 12.0,
+                        "gain": 8.0
+                    }
+                },
+                "Verb_Plate": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "bandwidth": 0.5,
+                        "tail": 0.4,
+                        "damping": 0.75,
+                        "blend": 0.25
+                    }
+                },
+                "notes": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {}
+                }
+            }
+        },
+        {
+            "name": "SOLO_GOLDTOP",
+            "data": {
+                "Kars": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "volume": 80.0,
+                        "release": 4.0,
+                        "sustain": 0.0
+                    }
+                },
+                "EQ_fil4": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "enable": 1.0,
+                        "gain": 0.0,
+                        "HighPass": 1.0,
+                        "HPfreq": 80.0,
+                        "HPQ": 0.7,
+                        "LowPass": 1.0,
+                        "LPfreq": 8000.0,
+                        "LPQ": 1.0,
+                        "LSsec": 1.0,
+                        "LSfreq": 80.0,
+                        "LSq": 1.0,
+                        "LSgain": 0.0,
+                        "sec1": 1.0,
+                        "freq1": 160.0,
+                        "q1": 0.6,
+                        "gain1": 0.0,
+                        "sec2": 1.0,
+                        "freq2": 397.0,
+                        "q2": 0.6,
+                        "gain2": 0.0,
+                        "sec3": 1.0,
+                        "freq3": 1250.0,
+                        "q3": 0.6,
+                        "gain3": 0.0,
+                        "sec4": 1.0,
+                        "freq4": 2500.0,
+                        "q4": 0.6,
+                        "gain4": 0.0,
+                        "HSsec": 1.0,
+                        "HSfreq": 8000.0,
+                        "HSq": 1.0,
+                        "HSgain": 0.0,
+                        "peakreset": 1.0
+                    }
+                },
+                "Comp": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "RATIO": 8.0,
+                        "KNEE": 2.0,
+                        "THRESHOLD": -30.0,
+                        "RELEASE": 0.7,
+                        "ATTACK": 0.001,
+                        "BYPASS": 0
+                    }
+                },
+                "Muff": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "TONE": 0.35,
+                        "VOLUME": 0.55
+                    }
+                },
+                "Gate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "switch": 1,
+                        "threshold": -50.0,
+                        "attack": 10.0,
+                        "hold": 100.0,
+                        "decay": 200.0,
+                        "gaterange": -90.0
+                    }
+                },
+                "Phaser": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "dry_wet": 30.0,
+                        "level": 0.0,
+                        "speed": 0.3
+                    }
+                },
+                "Boost": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "fslider0_": 1.2,
+                        "fslider1_": 1.0
+                    }
+                },
+                "AmpVTS": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "over": 1.0,
+                        "gain": 0.5,
+                        "bright": 0.7,
+                        "power": 0.75,
+                        "tonestack": 0.0,
+                        "bass": 0.4,
+                        "mid": 0.6,
+                        "treble": 0.5,
+                        "attack": 0.5,
+                        "squash": 0.7,
+                        "low_cut": 0.5
+                    }
+                },
+                "CabIV": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "model": 12.0,
+                        "gain": 8.0
+                    }
+                },
+                "Verb_Plate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "bandwidth": 0.5,
+                        "tail": 0.4,
+                        "damping": 0.75,
+                        "blend": 0.25
+                    }
+                },
+                "notes": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {}
+                }
+            }
+        },
+        {
+            "name": "LIVE_SWIRL",
+            "data": {
+                "Kars": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "volume": 80.0,
+                        "release": 4.0,
+                        "sustain": 0.0
+                    }
+                },
+                "EQ_fil4": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "enable": 1.0,
+                        "gain": 0.0,
+                        "HighPass": 1.0,
+                        "HPfreq": 80.0,
+                        "HPQ": 0.7,
+                        "LowPass": 1.0,
+                        "LPfreq": 8000.0,
+                        "LPQ": 1.0,
+                        "LSsec": 1.0,
+                        "LSfreq": 80.0,
+                        "LSq": 1.0,
+                        "LSgain": 0.0,
+                        "sec1": 1.0,
+                        "freq1": 160.0,
+                        "q1": 0.6,
+                        "gain1": 0.0,
+                        "sec2": 1.0,
+                        "freq2": 397.0,
+                        "q2": 0.6,
+                        "gain2": 0.0,
+                        "sec3": 1.0,
+                        "freq3": 1250.0,
+                        "q3": 0.6,
+                        "gain3": 0.0,
+                        "sec4": 1.0,
+                        "freq4": 2500.0,
+                        "q4": 0.6,
+                        "gain4": 0.0,
+                        "HSsec": 1.0,
+                        "HSfreq": 8000.0,
+                        "HSq": 1.0,
+                        "HSgain": 0.0,
+                        "peakreset": 1.0
+                    }
+                },
+                "Comp": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "RATIO": 4.0,
+                        "KNEE": 4.0,
+                        "THRESHOLD": -25.0,
+                        "RELEASE": 0.5,
+                        "ATTACK": 0.002,
+                        "BYPASS": 0
+                    }
+                },
+                "Muff": {
+                    "bypassed": true,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "TONE": 0.35,
+                        "VOLUME": 0.55
+                    }
+                },
+                "Gate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "switch": 0,
+                        "threshold": -70.0,
+                        "attack": 30.0,
+                        "hold": 500.0,
+                        "decay": 1000.0,
+                        "gaterange": -90.0
+                    }
+                },
+                "Phaser": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "dry_wet": 40.0,
+                        "level": 0.0,
+                        "speed": 0.5
+                    }
+                },
+                "Boost": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "fslider0_": 1.0,
+                        "fslider1_": 1.4
+                    }
+                },
+                "AmpVTS": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "over": 1.0,
+                        "gain": 0.35,
+                        "bright": 0.7,
+                        "power": 0.75,
+                        "tonestack": 0.0,
+                        "bass": 0.4,
+                        "mid": 0.6,
+                        "treble": 0.5,
+                        "attack": 0.5,
+                        "squash": 0.7,
+                        "low_cut": 0.5
+                    }
+                },
+                "CabIV": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "model": 12.0,
+                        "gain": 6.0
+                    }
+                },
+                "Verb_Plate": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {
+                        "bandwidth": 0.5,
+                        "tail": 0.7,
+                        "damping": 0.65,
+                        "blend": 0.5
+                    }
+                },
+                "notes": {
+                    "bypassed": false,
+                    "preset": "",
+                    "parameters": {},
+                    "ports": {}
+                }
+            }
+        }
+    ],
+    "current": 0
+}

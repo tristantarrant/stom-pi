@@ -18,7 +18,7 @@ Depends: ${shlibs:Depends},
          ${misc:Depends},
          adduser
 Recommends: stom-pi-modhost
-Description: Web UI / HMI server for Rustyfoot (stom-pi)
+Description: Web UI / HMI server for Stom-Pi
  mod-ui is the webserver that delivers the HTML5 pedalboard editor and
  talks to the stom-pi audio host (mod-host) over its socket. This package
  ships the UI under /usr/share/stom-pi/, a self-contained Python venv with

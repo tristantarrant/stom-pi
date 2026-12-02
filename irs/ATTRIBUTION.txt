@@ -1,0 +1,44 @@
+Speaker cabinet impulse responses (IRs)
+========================================
+
+Origin
+------
+BESTPLUGINS MEGA PACK 1+3 and 2
+Copyright (C) 2013 David Fau Casquel
+
+The files are redistributed under the GNU General Public License version 2 or
+later (GPLv2+), re-licensed by the copyright holder (David Fau Casquel). The
+re-license is recorded upstream:
+
+    brummer10/guitarix commit 6b3d3cf9:
+    "fix show_preset button behaviour; re-license BESTPLUGINS IR-Files to
+     GPLv2+ (thanks to David Fau Casquel)"
+
+Copied from the brummer10/guitarix repository, trunk/IR/BestPlugins_Amps/ and
+trunk/IR/BestPlugins_Bands/ (originals: 24-bit PCM, 44.1 kHz, mono).
+
+Transformation
+--------------
+Pre-processed for the cabsim-IR-loader plugin
+(http://moddevices.com/plugins/mod-devel/cabsim-IR-loader), which only uses
+the first 2048 samples (42.7 ms at 48 kHz) of a loaded IR and resamples to
+the host sample rate. Each file here is therefore:
+
+    48 kHz, 16-bit, mono, exactly 2048 samples
+
+with leading silence trimmed; three short originals (In Flames Whoracle,
+Pantera, hatebreed) are zero-padded to the 2048-sample length. Longer
+originals are truncated to the same window (the loader would do this anyway).
+
+Excluded
+--------
+trunk/IR/greathall.wav (hall reverb IR): a 42.7 ms head carries no room
+character, and unlike the BestPlugins files it has no individual license
+notice in the upstream tree.
+
+Installation
+------------
+Installed to /usr/share/stom-pi/irs/ by debian/scripts/stage-build.sh.
+Select files via the IR loader plugin (patch:Set on its control port with
+property http://moddevices.com/plugins/mod-devel/cabsim-IR-loader#ir and an
+atom:Path value; the choice is persisted in the plugin's state).
