@@ -80,6 +80,7 @@ mkdir -p "$STAGE/usr/bin" "$STAGE/etc/default" "$STAGE/usr/lib/systemd/system"
 cp "$SRC/usr/bin/stom-pi"                     "$STAGE/usr/bin/"
 chmod 755 "$STAGE/usr/bin/stom-pi"
 cp "$SRC/etc/default/stom-pi"                 "$STAGE/etc/default/"
+cp "$SRC/etc/mod-hardware-descriptor.json"    "$STAGE/etc/"
 cp "$SRC/usr/lib/systemd/system/stom-pi.service" "$STAGE/usr/lib/systemd/system/"
 
 echo ">> smoke test: import webserver + ctypes bridge inside the venv"

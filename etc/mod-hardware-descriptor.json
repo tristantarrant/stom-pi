@@ -1,0 +1,21 @@
+{
+    "actuators": [],
+    "addressing_pages": 0,
+    "codec_truebypass": false,
+    "factory_pedalboards": false,
+    "has_noisegate": false,
+    "hmi_actuator_group_prefix": false,
+    "hmi_bank_navigation": false,
+    "hmi_eeprom": false,
+    "hmi_set_master_vol": false,
+    "hmi_set_pb_name": true,
+    "hmi_set_ss_name": true,
+    "hmi_set_tuner_input": true,
+    "hmi_set_tuner_ref_freq": true,
+    "hmi_show_empty_pages": false,
+    "hmi_subpages": false,
+    "name": "Stom-Pi",
+    "platform": "stom-pi",
+    "swapped_audio_channels": false,
+    "tuner_input_save": true
+}
