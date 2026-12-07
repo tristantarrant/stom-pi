@@ -5,7 +5,13 @@
 set -eu
 
 if [ -r /etc/default/stom-pi ]; then
-    . /etc/default/stom-pi  # operator overrides (conffile) win over the defaults below
+    # Export every override: /etc/default files use plain assignments, and
+    # python only sees exported variables. Without set -a a correct conffile
+    # (MOD_HMI_TRANSPORT=tcp, MOD_DEFAULT_PEDALBOARD=…) is silently ignored and
+    # mod-ui falls back to its serial HMI default.
+    set -a
+    . /etc/default/stom-pi
+    set +a
 fi
 
 # Read-only assets.
@@ -36,5 +42,15 @@ export MOD_FACTORY_BANKS_JSON="${MOD_FACTORY_BANKS_JSON:-$MOD_DATA_DIR/banks-fac
 # Webserver port. 80 needs CAP_NET_BIND_SERVICE (granted by stom-pi.service);
 # override to a high number in /etc/default/stom-pi if you don't want that capability.
 export MOD_DEVICE_WEBSERVER_PORT="${MOD_DEVICE_WEBSERVER_PORT:-80}"
+
+# HMI transport. This appliance has no serial HMI: the companion app is a TCP
+# server (9898). mod-ui's own defaults are serial and port 5000, and an older
+# /etc/default/stom-pi (a conffile, so upgrades keep it) may not set these.
+# Default them here so an outdated conffile cannot silently fall back to serial;
+# the conffile still wins when it sets a value.
+export MOD_HMI_TRANSPORT="${MOD_HMI_TRANSPORT:-tcp}"
+export MOD_HMI_TCP_HOST="${MOD_HMI_TCP_HOST:-127.0.0.1}"
+export MOD_HMI_TCP_PORT="${MOD_HMI_TCP_PORT:-9898}"
+export MOD_HMI_TIMEOUT="${MOD_HMI_TIMEOUT:-10}"
 
 exec /usr/lib/stom-pi/venv/bin/python3 -m mod.webserver "$@"

@@ -1,4 +1,6 @@
 # Operator overrides for stom-pi-ui (sourced by /usr/bin/stom-pi).
+# The launcher sources this file with `set -a`, so every assignment below is
+# exported to the mod-ui process (plain VAR=value is enough; no `export`).
 # Every value is optional: if left unset, the launcher applies its built-in
 # default (shown in each comment). Values set here win over those defaults.
 
