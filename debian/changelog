@@ -1,3 +1,15 @@
+stom-pi-ui (0.1.4) unstable; urgency=medium
+
+  * HMI parameter setting: `cps <instance> :bypass <0|1>` now goes through
+    `Host.bypass()` instead of the generic `param_set`. `:bypass` is the virtual
+    port every instance has, not an LV2 control port, so the old path muted the
+    plug-in in mod-host but left `pluginData['bypassed']` — the value a saved
+    board writes as `ingen:enabled` — stale, and never applied the plug-in's
+    `lv2:enabled` port or told the web UI. This is what the companion app's new
+    pedal on/off button sends (needs stom-pi-hmi 1.0.0-6).
+
+ -- Dataforte <info@dataforte.fi>  Mon, 07 Dec 2026 21:30:00 +0200
+
 stom-pi-ui (0.1.3) unstable; urgency=medium
 
   * MIDI clock sender: the HMI's "send MIDI clock" adds `urn:mod:mclk`, which —
