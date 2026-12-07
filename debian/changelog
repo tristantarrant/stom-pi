@@ -1,3 +1,18 @@
+stom-pi-ui (0.1.2) unstable; urgency=medium
+
+  * Tuner: mod-ui asks mod-host for `urn:mod:gxtuner` (`urn:mod:tuna` with
+    MOD_TUNER_PLUGIN=tuna), a URI only MOD's own build creates by renaming the
+    bundle. A distribution with the upstream bundles installed has just
+    `http://guitarix.sourceforge.net/plugins/gxtuner#tuner`
+    (`http://gareus.org/oss/lv2/tuna#mod`), so `tn` failed with mod-host's
+    "can't get plugin" and the HMI tuner page stayed empty. `mod/host.py` now
+    resolves the URI against what is installed (`get_tuner_plugin_uri()`, same
+    `in`/`FREQ` port symbols) and logs an INFO line when it falls back; the
+    `tn` handler also logs a refused add. Companion app: a plain `r 0` reply is
+    a refusal (mod-ui sends `r 1` on success), so the page can report it.
+
+ -- Dataforte <info@dataforte.fi>  Mon, 07 Dec 2026 18:30:00 +0200
+
 stom-pi-ui (0.1.1) unstable; urgency=medium
 
   * mod-ui submodule bumped 30e3256c -> 2d5f556b (fork branch stom-pi-ui, rebased
