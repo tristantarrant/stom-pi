@@ -1,3 +1,18 @@
+stom-pi-ui (0.1.3) unstable; urgency=medium
+
+  * MIDI clock sender: the HMI's "send MIDI clock" adds `urn:mod:mclk`, which —
+    like the tuner — only exists on MOD hardware. The resolver from 0.1.2 is now
+    generic (`get_installed_uri()`, `URI_ALTERNATIVES`) and maps it to x42's
+    `http://gareus.org/oss/lv2/mclk`, the same plug-in mod-ui expects (atom MIDI
+    output port `mclk`). A missing bundle is no longer cached, so installing one
+    mid-session works on the next attempt.
+  * The sender is switched to host sync (`param_set 9993 sync 1`) after the add.
+    The upstream build free-runs at its `bpm` port, so without this the clock
+    would sit at a fixed 120 BPM instead of following the pedalboard tempo and
+    transport (mod-host is the JACK timebase master and feeds `time:Position`).
+
+ -- Dataforte <info@dataforte.fi>  Mon, 07 Dec 2026 20:00:00 +0200
+
 stom-pi-ui (0.1.2) unstable; urgency=medium
 
   * Tuner: mod-ui asks mod-host for `urn:mod:gxtuner` (`urn:mod:tuna` with
