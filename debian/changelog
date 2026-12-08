@@ -1,3 +1,15 @@
+stom-pi-ui (0.1.6) unstable; urgency=medium
+
+  * Track the bank the HMI is browsing: an absolute `b 2 <bank>` request is the
+    device selecting a bank, so mod-ui now records it (`self.bank_id`) and
+    persists it with the loaded pedalboard. Before, the host never learned the
+    selection and `is` after a reconnect reported the bank of the last loaded
+    board — which the HMI showed as a spontaneous jump to "All Pedalboards".
+  * Together with 0.1.5 (saving no longer writes bank 0 to last.json), the
+    selection survives reconnects and reboots.
+
+ -- Dataforte <info@dataforte.fi>  Wed, 09 Dec 2026 12:30:00 +0200
+
 stom-pi-ui (0.1.5) unstable; urgency=medium
 
   * Saving a pedalboard no longer resets the HMI's saved bank to "All
