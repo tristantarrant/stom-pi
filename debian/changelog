@@ -1,7 +1,7 @@
 stom-pi-ui (0.1.5) unstable; urgency=medium
 
   * Saving a pedalboard no longer resets the HMI's saved bank to "All
-    Pedalboards": `help` `pedalboard_save`/`save_as` wrote bank 0 to last.json
+    Pedalboards": `pedalboard_save`/`pedalboard_save_as` wrote bank 0 to last.json
     (the bank the HMI is on is kept now), so the next `is` (HMI reconnect or app
     start) moved the selection there. Companion app side (stom-pi-hmi
     1.0.0-16): once you pick a bank, a differing bank in `is` no longer moves it.
