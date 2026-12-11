@@ -1,3 +1,13 @@
+stom-pi-ui (0.1.9) unstable; urgency=medium
+
+  * Squash the fork's HMI/MIDI work: the ten commits on top of mod-ui master
+    11f8f526 are now two — "HMI support: TCP transport, commands, URI resolvers
+    and MIDI state" (254ef5ff) and the built-in user-files manager (402563cc).
+    The tree is identical to the previous tip 7cacb433; history is not
+    preserved on purpose, to keep the fork's commit count minimal.
+
+ -- Dataforte <info@dataforte.fi>  Fri, 11 Dec 2026 15:00:00 +0200
+
 stom-pi-ui (0.1.8) unstable; urgency=medium
 
   * Rebase the fork onto mod-ui master 11f8f526 (was 52d04a4b). Upstream brings
