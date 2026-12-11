@@ -1,3 +1,13 @@
+stom-pi-ui (0.1.8) unstable; urgency=medium
+
+  * Rebase the fork onto mod-ui master 11f8f526 (was 52d04a4b). Upstream brings
+    modgui:documentation accepting http(s) URLs and discussionURL accepting a
+    quoted string (html/js/effects.js, utils/utils_lilv.cpp); there were no
+    conflicts with our HMI and file-manager work. The 0.1.7 profile-values fix
+    is now at 7cacb433 (was 96f7601d, rebased away).
+
+ -- Dataforte <info@dataforte.fi>  Fri, 11 Dec 2026 14:00:00 +0200
+
 stom-pi-ui (0.1.7) unstable; urgency=medium
 
   * Bump mod-ui to 96f7601d (was ceab29b3): push the profile values (MIDI clock
