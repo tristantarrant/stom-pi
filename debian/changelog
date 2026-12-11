@@ -1,3 +1,15 @@
+stom-pi-ui (0.1.7) unstable; urgency=medium
+
+  * Bump mod-ui to 96f7601d (was ceab29b3): push the profile values (MIDI clock
+    source/send, program-change channels, stereo links and master-volume mode)
+    after every HMI (re)connect. At boot `profile_apply` runs before the
+    companion app is connected, so that `set_profile_values` message was lost
+    and the HMI's MIDI settings page showed defaults — the chosen channels
+    looked unsaved. Pairs with stom-pi-hmi 1.0.0-32, which caches the menu
+    values and seeds the page when it opens.
+
+ -- Dataforte <info@dataforte.fi>  Fri, 11 Dec 2026 13:00:00 +0200
+
 stom-pi-ui (0.1.6) unstable; urgency=medium
 
   * Track the bank the HMI is browsing: an absolute `b 2 <bank>` request is the
